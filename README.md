@@ -431,8 +431,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **LeadMasters AI Tech Solutions**
 - 📧 Email: support@leadmasters.ai
 - 🌐 Website: [www.leadmasters.ai](https://www.leadmasters.ai)
-- 📱 Phone: +1 (555) 123-4567
-
 ---
 
 **Built with ❤️ for LeadMasters AI Tech Solutions Fresher Assessment Program**
